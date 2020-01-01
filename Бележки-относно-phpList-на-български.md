@@ -6,7 +6,8 @@ phpList е софтуер, който се инсталира на сървър 
 * абонаментна онлайн услуга от [phpList.com](https://phpList.com)
 * инсталиране на софтуера на собствен сървър
 
-phpList е софтуер с отворен код, реализиран под **лиценз** [GNU AFFERO GENERAL PUBLIC LICENSE  Version 3](https://github.com/vanyog/phplist3/blob/master/LICENSE)<br>
+phpList е софтуер с отворен код, реализиран под<br>
+**лиценз** [GNU AFFERO GENERAL PUBLIC LICENSE  Version 3](https://github.com/vanyog/phplist3/blob/master/LICENSE)<br>
 **Сайт** [phpList.org](https://phpList.org) служи за координиране на съвместната работа на доброволците.<br> 
 **Документация на английски** може да намерите на адрес: [phplist.org/manual](https://www.phplist.org/manual)
 
